@@ -112,11 +112,11 @@
 <!-- TopNavBar (Shared Component) -->
 <header class="bg-surface/80 backdrop-blur-md border-b border-outline-variant/10 shadow-sm fixed top-0 w-full z-50">
 <div class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
-<a class="font-headline-md text-headline-md text-primary font-semibold hover:opacity-90 transition-opacity" href="home.html">
+<a class="font-headline-md text-headline-md text-primary font-semibold hover:opacity-90 transition-opacity" href="index.html">
     Dr. Abhijeet Gadiwadd
 </a>
 <nav class="hidden md:flex gap-1 items-center">
-    <a class="font-label-md text-label-md font-medium text-on-surface-variant hover:text-primary hover:bg-surface-container-low px-3.5 py-2 rounded-lg transition-all" href="home.html">Home</a>
+    <a class="font-label-md text-label-md font-medium text-on-surface-variant hover:text-primary hover:bg-surface-container-low px-3.5 py-2 rounded-lg transition-all" href="index.html">Home</a>
     <a class="font-label-md text-label-md font-medium text-on-surface-variant hover:text-primary hover:bg-surface-container-low px-3.5 py-2 rounded-lg transition-all" href="about.html">About</a>
     <a class="font-label-md text-label-md font-medium text-on-surface-variant hover:text-primary hover:bg-surface-container-low px-3.5 py-2 rounded-lg transition-all" href="treatments.html">Treatments</a>
     <a class="font-label-md text-label-md font-semibold text-primary border-b-2 border-primary pb-1 px-3.5 py-2" href="book_consultation.html">Contact</a>
@@ -147,7 +147,7 @@
 </div>
 <div>
 <label class="block font-label-md text-label-md text-on-surface mb-2" for="mobile">Mobile Number <span class="text-error">*</span></label>
-<input required pattern="[0-9+ -]{10,15}" class="w-full h-12 px-4 rounded-lg bg-surface-container-low border border-outline-variant/20 focus:border-primary focus:ring-1 focus:ring-primary font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/50 transition-colors" id="mobile" placeholder="+91 98765 43210" type="tel"/>
+<input required pattern="[0-9+ -]{10,15}" class="w-full h-12 px-4 rounded-lg bg-surface-container-low border border-outline-variant/20 focus:border-primary focus:ring-1 focus:ring-primary font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/50 transition-colors" id="mobile" placeholder="+91 91707 13111" type="tel"/>
 </div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -226,7 +226,7 @@
         <button onclick="resetBookingForm()" type="button" class="h-12 px-8 bg-surface-container-highest text-primary font-label-md text-label-md rounded-lg hover:bg-surface-container-high transition-colors">
             Book Another Appointment
         </button>
-        <a href="home.html" class="inline-flex items-center justify-center h-12 px-8 bg-primary text-on-primary font-label-md text-label-md rounded-lg hover:bg-primary-container transition-colors">
+        <a href="index.html" class="inline-flex items-center justify-center h-12 px-8 bg-primary text-on-primary font-label-md text-label-md rounded-lg hover:bg-primary-container transition-colors">
             Return to Home
         </a>
     </div>
@@ -247,22 +247,22 @@
 <li class="flex items-start gap-4">
 <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">location_on</span>
 <div>
-<p class="font-label-md text-label-md text-on-surface mb-1">Gadiwadd Homoeopathic Clinic</p>
-<p class="font-body-md text-body-md text-on-surface-variant">123 Wellness Avenue, Health District<br/>City Center, State 400001</p>
+<p class="font-label-md text-label-md text-on-surface mb-1">Dr. Abhijeet Arjun Gadiwadd Homoeopathy</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Plot No. 39, Yashwant Colony, Wadange<br/>Kolhapur, Maharashtra - 416229</p>
 </div>
 </li>
 <li class="flex items-start gap-4">
 <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">call</span>
 <div>
-<p class="font-label-md text-label-md text-on-surface mb-1">Phone &amp; WhatsApp</p>
-<p class="font-body-md text-body-md text-on-surface-variant">+91 98765 43210</p>
+<p class="font-label-md text-label-md text-on-surface mb-1">Direct Phone &amp; WhatsApp</p>
+<a href="tel:+919170713111" class="font-body-md text-body-md text-primary font-semibold hover:underline">+91 9170713111</a>
 </div>
 </li>
 <li class="flex items-start gap-4">
 <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">mail</span>
 <div>
 <p class="font-label-md text-label-md text-on-surface mb-1">Email</p>
-<p class="font-body-md text-body-md text-on-surface-variant">appointments@drgadiwadd.com</p>
+<a href="mailto:abhijeetgadiwadd7131@gmail.com" class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors">abhijeetgadiwadd7131@gmail.com</a>
 </div>
 </li>
 <li class="flex items-start gap-4">
@@ -274,11 +274,22 @@
 </li>
 </ul>
 </div>
-<!-- Map Placeholder -->
-<div class="rounded-xl overflow-hidden h-48 border border-outline-variant/10 bg-surface-container flex items-center justify-center relative">
-<div class="absolute inset-0 bg-surface-variant/30 flex items-center justify-center flex-col gap-2">
-<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">map</span>
-<p class="font-label-md text-label-md text-on-surface-variant">Google Maps Integration</p>
+<!-- Interactive Google Map Integration -->
+<div class="rounded-xl overflow-hidden border border-outline-variant/10 bg-surface-container-low shadow-sm relative group">
+<div class="relative w-full h-64">
+<iframe 
+    title="Dr. Abhijeet Gadiwadd Clinic Location in Wadange, Kolhapur, Maharashtra"
+    class="w-full h-full border-0 filter grayscale-[15%] contrast-[1.05] group-hover:grayscale-0 transition-all duration-500"
+    src="https://maps.google.com/maps?q=Wadange%2C+Kolhapur%2C+Maharashtra&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+    loading="lazy" 
+    allowfullscreen 
+    referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+<!-- Floating Get Directions Action -->
+<a href="https://www.google.com/maps/search/?api=1&amp;query=Wadange+Kolhapur+Maharashtra" target="_blank" rel="noopener noreferrer" class="absolute bottom-3 right-3 bg-surface/95 backdrop-blur-md border border-outline-variant/20 px-3.5 py-1.5 rounded-lg text-xs font-label-md text-primary font-semibold hover:bg-primary hover:text-on-primary shadow-md transition-all flex items-center gap-1.5">
+    <span class="material-symbols-outlined text-sm">directions</span>
+    <span>Get Directions</span>
+</a>
 </div>
 </div>
 </div>
@@ -291,21 +302,21 @@
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 md:gap-12 pb-12 border-b border-outline-variant/15">
         <!-- Brand & Practice Overview (5 cols on lg) -->
         <div class="lg:col-span-5 space-y-4">
-            <a class="font-headline-md text-headline-md text-primary font-semibold inline-block hover:opacity-90 transition-opacity" href="home.html">
+            <a class="font-headline-md text-headline-md text-primary font-semibold inline-block hover:opacity-90 transition-opacity" href="index.html">
                 Dr. Abhijeet Gadiwadd
             </a>
             <div>
                 <div class="inline-flex items-center gap-2 bg-secondary/10 text-secondary font-label-md text-xs px-3 py-1 rounded-full">
                     <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">medical_services</span>
-                    BHMS · Metabolic Health Practitioner
+                    BHMS · Reg. No. 54831 (MCH)
                 </div>
             </div>
             <p class="font-body-md text-on-surface-variant text-sm leading-relaxed max-w-sm">
                 Integrating evidence-grounded metabolic science with classical clinical homoeopathy to provide personalized, root-cause healing.
             </p>
             <div class="pt-2 text-xs font-body-md text-on-surface-variant flex flex-col gap-1.5">
-                <span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-secondary">location_on</span> Clinic in Kolhapur, Maharashtra</span>
-                <span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-secondary">call</span> Direct Line: +91 98765 43210</span>
+                <span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-secondary">location_on</span> Plot No. 39, Yashwant Colony, Wadange, Kolhapur - 416229</span>
+                <span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-secondary">call</span> Direct Line: +91 9170713111</span>
             </div>
         </div>
 
@@ -327,7 +338,7 @@
             <div class="space-y-4">
                 <p class="font-label-md text-label-md text-primary uppercase tracking-wider text-xs font-semibold">The Practice</p>
                 <ul class="space-y-2.5 text-sm font-body-md">
-                    <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="home.html">Home</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="index.html">Home</a></li>
                     <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="about.html">About Doctor</a></li>
                     <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="treatments.html">All Treatments</a></li>
                     <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="book_consultation.html">Book Consultation</a></li>
@@ -374,7 +385,7 @@
 <!-- Mobile Menu Overlay -->
 <div id="mobile-menu" class="fixed inset-0 z-[60] bg-surface-container-lowest translate-x-full transition-transform duration-300 ease-in-out md:hidden flex flex-col">
     <div class="flex justify-between items-center p-6 border-b border-outline-variant/10">
-        <a class="font-headline-md text-headline-md text-primary font-semibold" href="home.html">
+        <a class="font-headline-md text-headline-md text-primary font-semibold" href="index.html">
             Dr. Abhijeet Gadiwadd
         </a>
         <button id="close-menu" class="text-primary p-2 rounded-lg hover:bg-surface-container-low transition-colors" aria-label="Close navigation menu">
@@ -382,7 +393,7 @@
         </button>
     </div>
     <nav class="flex flex-col items-center gap-8 pt-12 flex-grow">
-        <a class="font-label-md text-xl uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="home.html">Home</a>
+        <a class="font-label-md text-xl uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="index.html">Home</a>
         <a class="font-label-md text-xl uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="about.html">About</a>
         <a class="font-label-md text-xl uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="treatments.html">Treatments</a>
         <a class="font-label-md text-xl uppercase tracking-widest text-primary font-semibold border-b-2 border-primary pb-1" href="book_consultation.html">Contact</a>
@@ -491,8 +502,8 @@
 
     function handleShareClinic() {
         const shareData = {
-            title: 'Dr. Abhijeet Gadiwadd Clinic',
-            text: 'Gadiwadd Homoeopathic Clinic — Specialized Metabolic Health & Clinical Homoeopathy. Contact: +91 98765 43210',
+            title: 'Dr. Abhijeet Arjun Gadiwadd Clinic',
+            text: 'Dr. Abhijeet Arjun Gadiwadd Homoeopathy — Specialized Metabolic Health & Clinical Homoeopathy. Contact: +91 9170713111',
             url: window.location.href
         };
         if (navigator.share) {
@@ -519,7 +530,7 @@
     const modalData = {
         portal: {
             title: "Patient Portal",
-            body: "Welcome to the Dr. Abhijeet Gadiwadd Patient Sanctuary. Current registered patients can securely access diagnostic summaries, metabolic tracking charts, and customized homoeopathic prescription instructions through our encrypted portal service.<br/><br/>To request your direct portal credentials or schedule a follow-up consultation, please contact our clinic concierge or call <strong>+91 98765 43210</strong>."
+            body: "Welcome to the Dr. Abhijeet Gadiwadd Patient Sanctuary. Current registered patients can securely access diagnostic summaries, metabolic tracking charts, and customized homoeopathic prescription instructions through our encrypted portal service.<br/><br/>To request your direct portal credentials or schedule a follow-up consultation, please contact our clinic concierge or call <strong>+91 9170713111</strong>."
         },
         privacy: {
             title: "Privacy Policy",
