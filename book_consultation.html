@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact &amp; Appointment - Dr. Abhijeet Gadiwadd</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-error-container": "#93000a",
+                      "error-container": "#ffdad6",
+                      "secondary-fixed-dim": "#efbe80",
+                      "on-secondary-container": "#795420",
+                      "surface-container-low": "#f3f4f2",
+                      "inverse-on-surface": "#f0f1f0",
+                      "on-error": "#ffffff",
+                      "on-secondary-fixed": "#2a1800",
+                      "background": "#f8faf8",
+                      "error": "#ba1a1a",
+                      "secondary": "#7c5723",
+                      "tertiary-fixed-dim": "#f8b89d",
+                      "on-secondary-fixed-variant": "#61400d",
+                      "primary-container": "#164e4a",
+                      "on-surface": "#191c1c",
+                      "on-primary-fixed": "#00201e",
+                      "surface-container-highest": "#e1e3e1",
+                      "surface": "#f8faf8",
+                      "secondary-fixed": "#ffddb5",
+                      "inverse-primary": "#9bd1cb",
+                      "on-surface-variant": "#404847",
+                      "secondary-container": "#fecc8c",
+                      "on-primary-fixed-variant": "#174f4b",
+                      "on-tertiary-fixed": "#331203",
+                      "on-secondary": "#ffffff",
+                      "surface-dim": "#d9dad9",
+                      "on-primary-container": "#89beb8",
+                      "primary-fixed-dim": "#9bd1cb",
+                      "on-tertiary-fixed-variant": "#683b27",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "tertiary-fixed": "#ffdbcd",
+                      "outline": "#707977",
+                      "primary-fixed": "#b7ede7",
+                      "on-tertiary-container": "#e4a68c",
+                      "inverse-surface": "#2e3130",
+                      "tertiary": "#4c2513",
+                      "outline-variant": "#bfc8c6",
+                      "primary": "#003633",
+                      "surface-container": "#edeeed",
+                      "on-tertiary": "#ffffff",
+                      "surface-variant": "#e1e3e1",
+                      "surface-bright": "#f8faf8",
+                      "on-background": "#191c1c",
+                      "tertiary-container": "#673b27",
+                      "surface-container-high": "#e7e8e7",
+                      "surface-tint": "#336762"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "unit": "8px",
+                      "margin-mobile": "20px",
+                      "section-padding": "80px",
+                      "container-max": "1280px"
+              },
+              "fontFamily": {
+                      "body-lg": ["'Hanken Grotesk'", "sans-serif"],
+                      "body-md": ["'Hanken Grotesk'", "sans-serif"],
+                      "display-lg": ["'Source Serif 4'", "serif"],
+                      "headline-lg-mobile": ["'Source Serif 4'", "serif"],
+                      "headline-md": ["'Source Serif 4'", "serif"],
+                      "headline-lg": ["'Source Serif 4'", "serif"],
+                      "label-md": ["'Hanken Grotesk'", "sans-serif"]
+              },
+              "fontSize": {
+                      "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                      "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                      "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                      "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                      "headline-md": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                      "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                      "label-md": ["15px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .soft-shadow {
+            box-shadow: 0 4px 20px rgba(22, 78, 74, 0.06);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed min-h-screen flex flex-col">
+<!-- TopNavBar (Shared Component) -->
+<header class="bg-surface/80 backdrop-blur-md border-b border-outline-variant/10 shadow-sm fixed top-0 w-full z-50">
+<div class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+<a class="font-headline-md text-headline-md text-primary font-semibold hover:opacity-90 transition-opacity" href="home.html">
+    Dr. Abhijeet Gadiwadd
+</a>
+<nav class="hidden md:flex gap-1 items-center">
+    <a class="font-label-md text-label-md font-medium text-on-surface-variant hover:text-primary hover:bg-surface-container-low px-3.5 py-2 rounded-lg transition-all" href="home.html">Home</a>
+    <a class="font-label-md text-label-md font-medium text-on-surface-variant hover:text-primary hover:bg-surface-container-low px-3.5 py-2 rounded-lg transition-all" href="about.html">About</a>
+    <a class="font-label-md text-label-md font-medium text-on-surface-variant hover:text-primary hover:bg-surface-container-low px-3.5 py-2 rounded-lg transition-all" href="treatments.html">Treatments</a>
+    <a class="font-label-md text-label-md font-semibold text-primary border-b-2 border-primary pb-1 px-3.5 py-2" href="book_consultation.html">Contact</a>
+</nav>
+<a href="#appointment-form" class="hidden md:flex bg-primary text-on-primary h-[52px] px-8 items-center justify-center rounded-lg font-label-md text-label-md font-medium hover:bg-primary-container hover:text-on-primary-container transition-all duration-300 shadow-sm">
+    Book Consultation
+</a>
+<button id="open-menu" class="md:hidden text-primary p-2 flex items-center justify-center rounded-lg hover:bg-surface-container-low transition-colors" aria-label="Open navigation menu">
+    <span class="material-symbols-outlined" style="font-size: 28px;">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-grow pt-32 pb-section-padding px-margin-mobile md:px-gutter max-w-container-max mx-auto w-full">
+<!-- Hero Section -->
+<section class="mb-16 text-center max-w-3xl mx-auto">
+<h1 class="font-display-lg text-display-lg text-primary mb-6">Book Your Consultation</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Take the first step towards optimized metabolic health and holistic wellness. Schedule your appointment below and our team will confirm your slot shortly.</p>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Form Column -->
+<div id="appointment-form" class="lg:col-span-7 scroll-mt-28">
+<div class="bg-surface-container-lowest rounded-xl p-8 soft-shadow border border-outline-variant/10 relative">
+<form id="consultation-form" class="space-y-6" onsubmit="handleFormSubmit(event)">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="fullName">Full Name <span class="text-error">*</span></label>
+<input required class="w-full h-12 px-4 rounded-lg bg-surface-container-low border border-outline-variant/20 focus:border-primary focus:ring-1 focus:ring-primary font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/50 transition-colors" id="fullName" placeholder="e.g. Ananya Deshmukh" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="mobile">Mobile Number <span class="text-error">*</span></label>
+<input required pattern="[0-9+ -]{10,15}" class="w-full h-12 px-4 rounded-lg bg-surface-container-low border border-outline-variant/20 focus:border-primary focus:ring-1 focus:ring-primary font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/50 transition-colors" id="mobile" placeholder="+91 98765 43210" type="tel"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="email">Email Address <span class="text-error">*</span></label>
+<input required class="w-full h-12 px-4 rounded-lg bg-surface-container-low border border-outline-variant/20 focus:border-primary focus:ring-1 focus:ring-primary font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/50 transition-colors" id="email" placeholder="ananya@example.com" type="email"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="age">Age</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-low border border-outline-variant/20 focus:border-primary focus:ring-1 focus:ring-primary font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/50 transition-colors" id="age" min="1" max="120" placeholder="32" type="number"/>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="concern">Primary Health Concern <span class="text-error">*</span></label>
+<select required class="w-full h-12 px-4 rounded-lg bg-surface-container-low border border-outline-variant/20 focus:border-primary focus:ring-1 focus:ring-primary font-body-md text-body-md text-on-surface transition-colors cursor-pointer" id="concern">
+<option value="" disabled selected>Select your primary concern</option>
+<option value="metabolic">Metabolic Health & Syndrome</option>
+<option value="weight">Weight & Insulin Resistance</option>
+<option value="pcos">PCOS / PCOD Care</option>
+<option value="thyroid">Thyroid Disorders</option>
+<option value="other">General Homoeopathic Care & Other</option>
+</select>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="mode">Preferred Mode</label>
+<select class="w-full h-12 px-4 rounded-lg bg-surface-container-low border border-outline-variant/20 focus:border-primary focus:ring-1 focus:ring-primary font-body-md text-body-md text-on-surface transition-colors cursor-pointer" id="mode">
+<option value="clinic">In-Clinic (Kolhapur)</option>
+<option value="online">Online Video Consultation</option>
+</select>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="date">Preferred Date <span class="text-error">*</span></label>
+<input required class="w-full h-12 px-4 rounded-lg bg-surface-container-low border border-outline-variant/20 focus:border-primary focus:ring-1 focus:ring-primary font-body-md text-body-md text-on-surface transition-colors cursor-pointer" id="date" type="date"/>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="message">Additional Message (Optional)</label>
+<textarea class="w-full px-4 py-3 rounded-lg bg-surface-container-low border border-outline-variant/20 focus:border-primary focus:ring-1 focus:ring-primary font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/50 transition-colors" id="message" placeholder="Any specific symptoms, previous treatments, or notes you would like Dr. Gadiwadd to know..." rows="4"></textarea>
+</div>
+<button id="submit-btn" class="w-full h-[52px] bg-primary text-on-primary font-label-md text-label-md rounded-lg hover:bg-primary-container hover:text-on-primary-container transition-all duration-300 shadow-md active:scale-98 flex items-center justify-center gap-2 cursor-pointer" type="submit">
+    <span>Request Appointment</span>
+    <span class="material-symbols-outlined text-lg">calendar_today</span>
+</button>
+</form>
+
+<!-- Success Confirmation State (Initially Hidden) -->
+<div id="success-view" class="hidden py-8 px-4 text-center space-y-6 animate-in fade-in zoom-in-95 duration-300">
+    <div class="w-16 h-16 bg-primary/10 text-primary rounded-full flex items-center justify-center mx-auto shadow-inner">
+        <span class="material-symbols-outlined text-4xl">check_circle</span>
+    </div>
+    <div>
+        <h3 class="font-headline-md text-3xl text-primary font-semibold mb-2">Appointment Requested!</h3>
+        <p class="font-body-md text-on-surface-variant max-w-md mx-auto leading-relaxed">
+            Thank you, <strong id="conf-name" class="text-primary font-semibold"></strong>. We have received your consultation request for <strong id="conf-date" class="text-primary font-semibold"></strong>.
+        </p>
+    </div>
+    <div class="bg-surface-container-low rounded-xl p-6 text-left max-w-md mx-auto border border-outline-variant/15 space-y-3 text-sm">
+        <div class="flex justify-between border-b border-outline-variant/10 pb-2">
+            <span class="text-on-surface-variant font-label-md">Concern</span>
+            <span id="conf-concern" class="font-semibold text-primary"></span>
+        </div>
+        <div class="flex justify-between border-b border-outline-variant/10 pb-2">
+            <span class="text-on-surface-variant font-label-md">Mode</span>
+            <span id="conf-mode" class="font-semibold text-primary"></span>
+        </div>
+        <div class="flex justify-between">
+            <span class="text-on-surface-variant font-label-md">Contact</span>
+            <span id="conf-contact" class="font-semibold text-primary"></span>
+        </div>
+    </div>
+    <p class="text-xs text-on-surface-variant max-w-md mx-auto">
+        Our clinical desk will reach out via WhatsApp / Phone to confirm your exact appointment slot.
+    </p>
+    <div class="pt-4 flex flex-col sm:flex-row justify-center gap-4">
+        <button onclick="resetBookingForm()" type="button" class="h-12 px-8 bg-surface-container-highest text-primary font-label-md text-label-md rounded-lg hover:bg-surface-container-high transition-colors">
+            Book Another Appointment
+        </button>
+        <a href="home.html" class="inline-flex items-center justify-center h-12 px-8 bg-primary text-on-primary font-label-md text-label-md rounded-lg hover:bg-primary-container transition-colors">
+            Return to Home
+        </a>
+    </div>
+</div>
+</div>
+</div>
+<!-- Info Column -->
+<div id="clinic-info" class="lg:col-span-5 space-y-8 scroll-mt-28">
+<!-- Visual -->
+<div class="rounded-xl overflow-hidden h-64 relative border border-outline-variant/10">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A brightly lit, modern medical clinic reception area featuring calming teal accents, soft white surfaces, and natural wood textures. The space exudes a premium, welcoming sanctuary aesthetic, with a neat consultation desk and subtle greenery. High-key lighting emphasizing cleanliness and warmth. Photorealistic, shallow depth of field." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDY_04_J1tv8m4Fo6Cge807QQC31aRiCpDNtedrnbb8IjpY5mCJpw5KJZJIZNI9ra0aymm6PdES2_IoLn3fxMv_kmxKQMlf48eadX2Ji-HHJYg0J_2NKLw5q1iqzWl2O1x0sl1v3qDYYfY8QHHPsfqRqNK1FHV2Amb_Kws7ExGRslBQOsbDBWz2B7fvRGew1nomNwydgIJ4Lz0nNphtsuoGA2tYDxOf9Wbezw5wCL9SfTEEfBhxu4SS"/>
+<div class="absolute inset-0 bg-primary/10"></div>
+</div>
+<!-- Contact Details Card -->
+<div class="bg-surface-container-low rounded-xl p-8 border border-outline-variant/10">
+<h3 class="font-headline-md text-headline-md text-primary mb-6">Clinic Information</h3>
+<ul class="space-y-6">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface mb-1">Gadiwadd Homoeopathic Clinic</p>
+<p class="font-body-md text-body-md text-on-surface-variant">123 Wellness Avenue, Health District<br/>City Center, State 400001</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">call</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface mb-1">Phone &amp; WhatsApp</p>
+<p class="font-body-md text-body-md text-on-surface-variant">+91 98765 43210</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">mail</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface mb-1">Email</p>
+<p class="font-body-md text-body-md text-on-surface-variant">appointments@drgadiwadd.com</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">schedule</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface mb-1">Working Hours</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Mon - Sat: 10:00 AM - 7:00 PM<br/>Sunday: Closed</p>
+</div>
+</li>
+</ul>
+</div>
+<!-- Map Placeholder -->
+<div class="rounded-xl overflow-hidden h-48 border border-outline-variant/10 bg-surface-container flex items-center justify-center relative">
+<div class="absolute inset-0 bg-surface-variant/30 flex items-center justify-center flex-col gap-2">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">map</span>
+<p class="font-label-md text-label-md text-on-surface-variant">Google Maps Integration</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant/20 w-full pt-16 md:pt-20 pb-12">
+<div class="max-w-container-max mx-auto px-6 md:px-8">
+    <!-- Main Footer Grid (Row & Column format) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 md:gap-12 pb-12 border-b border-outline-variant/15">
+        <!-- Brand & Practice Overview (5 cols on lg) -->
+        <div class="lg:col-span-5 space-y-4">
+            <a class="font-headline-md text-headline-md text-primary font-semibold inline-block hover:opacity-90 transition-opacity" href="home.html">
+                Dr. Abhijeet Gadiwadd
+            </a>
+            <div>
+                <div class="inline-flex items-center gap-2 bg-secondary/10 text-secondary font-label-md text-xs px-3 py-1 rounded-full">
+                    <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+                    BHMS · Metabolic Health Practitioner
+                </div>
+            </div>
+            <p class="font-body-md text-on-surface-variant text-sm leading-relaxed max-w-sm">
+                Integrating evidence-grounded metabolic science with classical clinical homoeopathy to provide personalized, root-cause healing.
+            </p>
+            <div class="pt-2 text-xs font-body-md text-on-surface-variant flex flex-col gap-1.5">
+                <span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-secondary">location_on</span> Clinic in Kolhapur, Maharashtra</span>
+                <span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-secondary">call</span> Direct Line: +91 98765 43210</span>
+            </div>
+        </div>
+
+        <!-- Navigation Columns (7 cols on lg, 2 cols on mobile, 3 cols on sm+) -->
+        <div class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-8">
+            <!-- Col 1: Clinical Focus -->
+            <div class="space-y-4">
+                <p class="font-label-md text-label-md text-primary uppercase tracking-wider text-xs font-semibold">Clinical Focus</p>
+                <ul class="space-y-2.5 text-sm font-body-md">
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="treatments.html#metabolic">Metabolic Health</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="treatments.html#weight">Weight Management</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="treatments.html#pcos">PCOS/PCOD Care</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="treatments.html#diabetes">Diabetes Care</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="treatments.html#fatty-liver">Fatty Liver</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 2: The Practice -->
+            <div class="space-y-4">
+                <p class="font-label-md text-label-md text-primary uppercase tracking-wider text-xs font-semibold">The Practice</p>
+                <ul class="space-y-2.5 text-sm font-body-md">
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="home.html">Home</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="about.html">About Doctor</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="treatments.html">All Treatments</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="book_consultation.html">Book Consultation</a></li>
+                    <li><button type="button" class="text-left text-on-surface-variant hover:text-primary transition-colors block py-0.5" onclick="openInfoModal('portal')">Patient Portal</button></li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Clinic Hours & Share -->
+            <div class="col-span-2 sm:col-span-1 space-y-4">
+                <p class="font-label-md text-label-md text-primary uppercase tracking-wider text-xs font-semibold">Clinic Hours</p>
+                <ul class="space-y-2 text-xs font-body-md text-on-surface-variant leading-relaxed">
+                    <li class="font-semibold text-primary">Mon - Sat: 10:00 AM - 7:00 PM</li>
+                    <li>Sunday: Prior Appointment</li>
+                    <li class="pt-1 text-secondary font-medium">In-Clinic & Video Consults</li>
+                </ul>
+                <div class="pt-2 flex items-center gap-3">
+                    <button id="share-btn" type="button" title="Share or Copy Clinic Details" class="h-9 px-3 rounded-lg bg-surface-container-highest flex items-center gap-1.5 text-xs font-label-md text-primary hover:bg-secondary hover:text-on-secondary transition-colors cursor-pointer" onclick="handleShareClinic()">
+                        <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">share</span>
+                        <span>Share Clinic</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sub-Footer Bottom Row -->
+    <div class="pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-body-md text-on-surface-variant">
+        <div class="space-y-1 text-center md:text-left">
+            <p>
+                &copy; 2024 Dr. Abhijeet Gadiwadd. All rights reserved. Medical Disclaimer: Content is for educational guidance and does not replace in-person consultation.
+            </p>
+            <p class="text-xs text-on-surface-variant/80">
+                All rights of design and development are reserved to <a href="https://kaxon.in" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:text-secondary transition-colors underline decoration-primary/30 underline-offset-2">Kaxon</a>.
+            </p>
+        </div>
+        <div class="flex items-center gap-6 shrink-0">
+            <button type="button" class="text-on-surface-variant hover:text-primary transition-colors" onclick="openInfoModal('privacy')">Privacy Policy</button>
+            <button type="button" class="text-on-surface-variant hover:text-primary transition-colors" onclick="openInfoModal('terms')">Terms of Service</button>
+            <button type="button" class="text-on-surface-variant hover:text-primary transition-colors" onclick="openInfoModal('portal')">Patient Portal</button>
+        </div>
+    </div>
+</div>
+</footer>
+<!-- Mobile Menu Overlay -->
+<div id="mobile-menu" class="fixed inset-0 z-[60] bg-surface-container-lowest translate-x-full transition-transform duration-300 ease-in-out md:hidden flex flex-col">
+    <div class="flex justify-between items-center p-6 border-b border-outline-variant/10">
+        <a class="font-headline-md text-headline-md text-primary font-semibold" href="home.html">
+            Dr. Abhijeet Gadiwadd
+        </a>
+        <button id="close-menu" class="text-primary p-2 rounded-lg hover:bg-surface-container-low transition-colors" aria-label="Close navigation menu">
+            <span class="material-symbols-outlined text-3xl">close</span>
+        </button>
+    </div>
+    <nav class="flex flex-col items-center gap-8 pt-12 flex-grow">
+        <a class="font-label-md text-xl uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="home.html">Home</a>
+        <a class="font-label-md text-xl uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="about.html">About</a>
+        <a class="font-label-md text-xl uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="treatments.html">Treatments</a>
+        <a class="font-label-md text-xl uppercase tracking-widest text-primary font-semibold border-b-2 border-primary pb-1" href="book_consultation.html">Contact</a>
+    </nav>
+    <div class="p-6 border-t border-outline-variant/10">
+        <a href="#appointment-form" onclick="closeMobileMenu()" class="w-full bg-primary text-on-primary h-[52px] flex items-center justify-center rounded-lg font-label-md text-label-md hover:bg-primary-container transition-all">
+            Book Consultation
+        </a>
+    </div>
+</div>
+<!-- Info / Legal Modal -->
+<div id="info-modal" class="fixed inset-0 z-[70] bg-black/50 backdrop-blur-sm hidden items-center justify-center p-4">
+    <div class="bg-surface-container-lowest border border-outline-variant/20 rounded-2xl max-w-lg w-full p-8 shadow-2xl relative animate-in fade-in zoom-in-95 duration-200">
+        <button onclick="closeInfoModal()" class="absolute top-6 right-6 text-on-surface-variant hover:text-primary transition-colors p-1 rounded-lg hover:bg-surface-container-low" aria-label="Close modal">
+            <span class="material-symbols-outlined text-2xl">close</span>
+        </button>
+        <div id="modal-content">
+            <!-- Injected via JavaScript -->
+        </div>
+        <div class="mt-8 flex justify-end">
+            <button onclick="closeInfoModal()" class="h-10 px-6 bg-primary text-on-primary rounded-lg font-label-md text-label-md hover:bg-primary-container transition-all">Close</button>
+        </div>
+    </div>
+</div>
+
+<!-- Toast Notification -->
+<div id="toast" class="fixed bottom-8 right-8 z-[80] bg-primary text-on-primary px-6 py-3 rounded-lg shadow-xl font-body-md text-sm transition-all duration-300 opacity-0 translate-y-4 pointer-events-none flex items-center gap-2">
+    <span class="material-symbols-outlined text-lg">check_circle</span>
+    <span id="toast-msg">Clinic details copied to clipboard!</span>
+</div>
+
+<script>
+    const openMenuBtn = document.getElementById('open-menu');
+    const closeMenuBtn = document.getElementById('close-menu');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if(openMenuBtn && closeMenuBtn && mobileMenu) {
+        openMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.remove('translate-x-full');
+        });
+        closeMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.add('translate-x-full');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('translate-x-full');
+            });
+        });
+    }
+
+    // Set min date to today for appointment picker
+    const dateInput = document.getElementById('date');
+    if (dateInput) {
+        const today = new Date().toISOString().split('T')[0];
+        dateInput.min = today;
+    }
+
+    // Auto-select concern based on URL query parameter (e.g. ?concern=metabolic)
+    document.addEventListener('DOMContentLoaded', () => {
+        const params = new URLSearchParams(window.location.search);
+        const concernParam = params.get('concern');
+        const concernSelect = document.getElementById('concern');
+        if (concernParam && concernSelect) {
+            for (let option of concernSelect.options) {
+                if (option.value === concernParam) {
+                    concernSelect.value = concernParam;
+                    break;
+                }
+            }
+        }
+    });
+
+    function handleFormSubmit(e) {
+        e.preventDefault();
+        const fullName = document.getElementById('fullName').value.trim();
+        const mobile = document.getElementById('mobile').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const concern = document.getElementById('concern');
+        const concernText = concern.options[concern.selectedIndex].text;
+        const mode = document.getElementById('mode');
+        const modeText = mode.options[mode.selectedIndex].text;
+        const date = document.getElementById('date').value;
+
+        if (!fullName || !mobile || !email || !date || !concern.value) {
+            showToast("Please fill in all required fields.");
+            return;
+        }
+
+        // Populate confirmation view
+        document.getElementById('conf-name').textContent = fullName;
+        document.getElementById('conf-date').textContent = new Date(date + 'T00:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' });
+        document.getElementById('conf-concern').textContent = concernText;
+        document.getElementById('conf-mode').textContent = modeText;
+        document.getElementById('conf-contact').textContent = `${mobile} (${email})`;
+
+        // Show confirmation view
+        document.getElementById('consultation-form').classList.add('hidden');
+        document.getElementById('success-view').classList.remove('hidden');
+        document.getElementById('appointment-form').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function resetBookingForm() {
+        document.getElementById('consultation-form').reset();
+        document.getElementById('consultation-form').classList.remove('hidden');
+        document.getElementById('success-view').classList.add('hidden');
+    }
+
+    function handleShareClinic() {
+        const shareData = {
+            title: 'Dr. Abhijeet Gadiwadd Clinic',
+            text: 'Gadiwadd Homoeopathic Clinic — Specialized Metabolic Health & Clinical Homoeopathy. Contact: +91 98765 43210',
+            url: window.location.href
+        };
+        if (navigator.share) {
+            navigator.share(shareData).catch(() => {});
+        } else {
+            navigator.clipboard.writeText(`${shareData.title} | ${shareData.text} | ${shareData.url}`).then(() => {
+                showToast("Clinic contact details copied to clipboard!");
+            });
+        }
+    }
+
+    function showToast(msg) {
+        const toast = document.getElementById('toast');
+        const toastMsg = document.getElementById('toast-msg');
+        if (toast && toastMsg) {
+            toastMsg.textContent = msg;
+            toast.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+            }, 3500);
+        }
+    }
+
+    const modalData = {
+        portal: {
+            title: "Patient Portal",
+            body: "Welcome to the Dr. Abhijeet Gadiwadd Patient Sanctuary. Current registered patients can securely access diagnostic summaries, metabolic tracking charts, and customized homoeopathic prescription instructions through our encrypted portal service.<br/><br/>To request your direct portal credentials or schedule a follow-up consultation, please contact our clinic concierge or call <strong>+91 98765 43210</strong>."
+        },
+        privacy: {
+            title: "Privacy Policy",
+            body: "Your clinical privacy is our highest priority. All patient consultations, medical histories, pathology reports, and communication records are strictly confidential and stored under medical encryption standards.<br/><br/>We will never share or disclose your personal contact or diagnostic details with third parties without your explicit written consent."
+        },
+        terms: {
+            title: "Terms of Service",
+            body: "The medical and metabolic content provided on this website is for informational and educational purposes. It is designed to complement, not replace, personalized clinical evaluations with Dr. Abhijeet Gadiwadd.<br/><br/>Appointment bookings submitted online are confirmed upon review by our clinical administration team."
+        }
+    };
+
+    function openInfoModal(type) {
+        const modal = document.getElementById('info-modal');
+        const content = document.getElementById('modal-content');
+        if (modal && content && modalData[type]) {
+            content.innerHTML = `
+                <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4 text-primary">
+                    <span class="material-symbols-outlined text-2xl">${type === 'portal' ? 'clinical_notes' : (type === 'privacy' ? 'lock' : 'verified_user')}</span>
+                </div>
+                <h3 class="font-headline-md text-2xl text-primary font-semibold mb-3">${modalData[type].title}</h3>
+                <p class="font-body-md text-on-surface-variant leading-relaxed text-sm md:text-base">${modalData[type].body}</p>
+            `;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+    }
+
+    function closeInfoModal() {
+        const modal = document.getElementById('info-modal');
+        if (modal) {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+    }
+
+    const infoModal = document.getElementById('info-modal');
+    if (infoModal) {
+        infoModal.addEventListener('click', (e) => {
+            if (e.target === infoModal) closeInfoModal();
+        });
+    }
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeInfoModal();
+    });
+</script>
+</body>
+</html>

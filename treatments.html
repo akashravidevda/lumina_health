@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Treatments - Dr. Abhijeet Gadiwadd</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-error-container": "#93000a",
+                      "error-container": "#ffdad6",
+                      "secondary-fixed-dim": "#efbe80",
+                      "on-secondary-container": "#795420",
+                      "surface-container-low": "#f3f4f2",
+                      "inverse-on-surface": "#f0f1f0",
+                      "on-error": "#ffffff",
+                      "on-secondary-fixed": "#2a1800",
+                      "background": "#f8faf8",
+                      "error": "#ba1a1a",
+                      "secondary": "#7c5723",
+                      "tertiary-fixed-dim": "#f8b89d",
+                      "on-secondary-fixed-variant": "#61400d",
+                      "primary-container": "#164e4a",
+                      "on-surface": "#191c1c",
+                      "on-primary-fixed": "#00201e",
+                      "surface-container-highest": "#e1e3e1",
+                      "surface": "#f8faf8",
+                      "secondary-fixed": "#ffddb5",
+                      "inverse-primary": "#9bd1cb",
+                      "on-surface-variant": "#404847",
+                      "secondary-container": "#fecc8c",
+                      "on-primary-fixed-variant": "#174f4b",
+                      "on-tertiary-fixed": "#331203",
+                      "on-secondary": "#ffffff",
+                      "surface-dim": "#d9dad9",
+                      "on-primary-container": "#89beb8",
+                      "primary-fixed-dim": "#9bd1cb",
+                      "on-tertiary-fixed-variant": "#683b27",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "tertiary-fixed": "#ffdbcd",
+                      "outline": "#707977",
+                      "primary-fixed": "#b7ede7",
+                      "on-tertiary-container": "#e4a68c",
+                      "inverse-surface": "#2e3130",
+                      "tertiary": "#4c2513",
+                      "outline-variant": "#bfc8c6",
+                      "primary": "#003633",
+                      "surface-container": "#edeeed",
+                      "on-tertiary": "#ffffff",
+                      "surface-variant": "#e1e3e1",
+                      "surface-bright": "#f8faf8",
+                      "on-background": "#191c1c",
+                      "tertiary-container": "#673b27",
+                      "surface-container-high": "#e7e8e7",
+                      "surface-tint": "#336762"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "unit": "8px",
+                      "margin-mobile": "20px",
+                      "section-padding": "80px",
+                      "container-max": "1280px"
+              },
+              "fontFamily": {
+                      "body-lg": ["'Hanken Grotesk'", "sans-serif"],
+                      "body-md": ["'Hanken Grotesk'", "sans-serif"],
+                      "display-lg": ["'Source Serif 4'", "serif"],
+                      "headline-lg-mobile": ["'Source Serif 4'", "serif"],
+                      "headline-md": ["'Source Serif 4'", "serif"],
+                      "headline-lg": ["'Source Serif 4'", "serif"],
+                      "label-md": ["'Hanken Grotesk'", "sans-serif"]
+              },
+              "fontSize": {
+                      "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                      "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                      "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                      "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                      "headline-md": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                      "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                      "label-md": ["15px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .custom-shadow {
+            box-shadow: 0 4px 24px rgba(0, 54, 51, 0.04);
+        }
+        .card-img-wrapper::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0,54,51,0.05), transparent);
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed min-h-screen flex flex-col">
+<!-- TopNavBar (Shared Component) -->
+<header class="bg-surface/80 backdrop-blur-md border-b border-outline-variant/10 shadow-sm fixed top-0 w-full z-50">
+<div class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+<a class="font-headline-md text-headline-md text-primary font-semibold hover:opacity-90 transition-opacity" href="home.html">
+    Dr. Abhijeet Gadiwadd
+</a>
+<nav class="hidden md:flex gap-1 items-center">
+    <a class="font-label-md text-label-md font-medium text-on-surface-variant hover:text-primary hover:bg-surface-container-low px-3.5 py-2 rounded-lg transition-all" href="home.html">Home</a>
+    <a class="font-label-md text-label-md font-medium text-on-surface-variant hover:text-primary hover:bg-surface-container-low px-3.5 py-2 rounded-lg transition-all" href="about.html">About</a>
+    <a class="font-label-md text-label-md font-semibold text-primary border-b-2 border-primary pb-1 px-3.5 py-2" href="treatments.html">Treatments</a>
+    <a class="font-label-md text-label-md font-medium text-on-surface-variant hover:text-primary hover:bg-surface-container-low px-3.5 py-2 rounded-lg transition-all" href="book_consultation.html">Contact</a>
+</nav>
+<a href="book_consultation.html" class="hidden md:flex bg-primary text-on-primary h-[52px] px-8 items-center justify-center rounded-lg font-label-md text-label-md font-medium hover:bg-primary-container hover:text-on-primary-container transition-all duration-300 shadow-sm">
+    Book Consultation
+</a>
+<button id="open-menu" class="md:hidden text-primary p-2 flex items-center justify-center rounded-lg hover:bg-surface-container-low transition-colors" aria-label="Open navigation menu">
+    <span class="material-symbols-outlined" style="font-size: 28px;">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-grow pt-24 pb-section-padding">
+<!-- Hero Section -->
+<header class="py-16 md:py-24 px-margin-mobile md:px-gutter max-w-container-max mx-auto text-center">
+<span class="inline-block px-4 py-1.5 rounded-full bg-secondary-fixed-dim/10 text-secondary dark:text-secondary-fixed-dim font-label-md text-label-md mb-8 border border-secondary-fixed-dim/20 tracking-widest uppercase">Clinical Focus</span>
+<h1 class="font-display-lg text-display-lg text-primary mb-8 max-w-4xl mx-auto">Explore Areas of Care</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto leading-relaxed">
+                A bespoke, science-aware approach to metabolic health and holistic well-being. Dr. Gadiwadd integrates deep medical insight with individualized care plans designed to restore balance and vitality.
+            </p>
+</header>
+<!-- Treatments Grid -->
+<section class="px-margin-mobile md:px-gutter max-w-container-max mx-auto py-12">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">
+<!-- Card 1 -->
+<article id="metabolic" class="bg-surface-container-lowest rounded-2xl overflow-hidden hover:-translate-y-1 transition-all duration-500 custom-shadow flex flex-col h-full group border border-outline-variant/10 scroll-mt-28">
+<div class="h-48 relative overflow-hidden card-img-wrapper bg-surface-container-low">
+<img alt="Abstract metabolic graphic" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-700 ease-out mix-blend-multiply" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjqPyY0nOFcLABKw86iApnLMcee2cns9lPciJ5Np-eeLKE_cMCttsdXTG3OK0UtngE-hoVHjXO8z4-Yu2odcSwevyl5iWlMbQUiYt9fMVR430V3-KbUujQLXGclMWYgekE1qeOypRAQrCzbh0i-HSMc80F5hDw0PvQ-i6qkHX_y4S56kDLk1_l5n012WIDyLAz6J_kMbBRvo9jp39Q7Tm97UXzIrHl_drIkKPlW41kjb0cse7EUwZp"/>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<h2 class="font-headline-md text-headline-md text-primary mb-4 group-hover:text-surface-tint transition-colors">Metabolic Disorders</h2>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-8 leading-relaxed">
+                        Comprehensive management of metabolic syndrome, focusing on root-cause resolution rather than mere symptom suppression. Tailored interventions integrating homoeopathic support.
+                    </p>
+<a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors flex items-center mt-auto uppercase tracking-wide" href="book_consultation.html?concern=metabolic">
+                        Consult on Metabolic Care <span class="material-symbols-outlined ml-2 text-[20px] transition-transform group-hover:translate-x-1" data-icon="arrow_right_alt">arrow_right_alt</span>
+</a>
+</div>
+</article>
+<!-- Card 2 -->
+<article id="weight" class="bg-surface-container-lowest rounded-2xl overflow-hidden hover:-translate-y-1 transition-all duration-500 custom-shadow flex flex-col h-full group border border-outline-variant/10 scroll-mt-28">
+<div class="h-48 relative overflow-hidden card-img-wrapper bg-surface-container-low">
+<img alt="Balance concept" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-700 ease-out mix-blend-multiply" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBu6Rg1y7Tbl4UB-UqKsHLes69HT7qb5FzLPoxjbIgbX0D6JIDxn3R9cnXKpvJeUf_5vuwxoc0oTjVjYI2W-y8YSMg5seljxhDpY9EZxnS2e2SPH4PUDbJYwAjuSjTJZpyJmc2bnyV8pGPi4m__MD1G41si9FxElMIWKbV9v4DIOrocQW1JhSBBK7kPvRsCScLK_p-fNrnhmaMVucbTsraJkaN9a8OO1cP_8S2Daa-2j6cqQJ3o6PrR"/>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<h2 class="font-headline-md text-headline-md text-primary mb-4 group-hover:text-surface-tint transition-colors">Weight Management</h2>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-8 leading-relaxed">
+                        Sustainable, scientifically grounded weight optimization strategies. We look beyond basic caloric metrics to understand your unique metabolic blueprint and hormonal landscape.
+                    </p>
+<a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors flex items-center mt-auto uppercase tracking-wide" href="book_consultation.html?concern=weight">
+                        Consult on Weight Health <span class="material-symbols-outlined ml-2 text-[20px] transition-transform group-hover:translate-x-1" data-icon="arrow_right_alt">arrow_right_alt</span>
+</a>
+</div>
+</article>
+<!-- Card 3 -->
+<article id="diabetes" class="bg-surface-container-lowest rounded-2xl overflow-hidden hover:-translate-y-1 transition-all duration-500 custom-shadow flex flex-col h-full group border border-outline-variant/10 scroll-mt-28">
+<div class="h-48 relative overflow-hidden card-img-wrapper bg-surface-container-low">
+<img alt="Cellular pattern" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-700 ease-out mix-blend-multiply" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtRgAHDSSWsuO-W-wjFQpMPW0wnS-JFyKOkL3naBwISptzDmHa_S9aY7TI4mbm4yzsbjbd3u1VQkNFsJLssqlUFo0YJqjCSlV2okM7SQEkjylAtW6V-ZJm2DGJBn7zF7_ksW8r_n2ipVoGnuK2_WTr9ckSkdhjutwC6T7hreltw3rkJkl9qAeRKw9SiaCPNpLV7y7SUSHuoKgm-gOolAU3tmL_pOCEKbwdxMLUHyfKcYeYv25FfFv3"/>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<h2 class="font-headline-md text-headline-md text-primary mb-4 group-hover:text-surface-tint transition-colors">Diabetes &amp; Pre-Diabetes</h2>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-8 leading-relaxed">
+                        Proactive strategies for blood sugar regulation and insulin sensitivity improvement. Emphasis on preventing progression and minimizing long-term systemic impact.
+                    </p>
+<a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors flex items-center mt-auto uppercase tracking-wide" href="book_consultation.html?concern=metabolic">
+                        Consult on Blood Sugar <span class="material-symbols-outlined ml-2 text-[20px] transition-transform group-hover:translate-x-1" data-icon="arrow_right_alt">arrow_right_alt</span>
+</a>
+</div>
+</article>
+<!-- Card 4 -->
+<article id="pcos" class="bg-surface-container-lowest rounded-2xl overflow-hidden hover:-translate-y-1 transition-all duration-500 custom-shadow flex flex-col h-full group border border-outline-variant/10 scroll-mt-28">
+<div class="h-48 relative overflow-hidden card-img-wrapper bg-surface-container-low">
+<img alt="Soft botanical elements" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-700 ease-out mix-blend-multiply" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkpjE_RawazotdK2LiCIGh4VaYOllT8c1Acr5yEbt3D1n5jKPfcjWswFJKJc334L80dHOSv0j4g6eMD_7Bqo78GdrqB4fBi7HFNNlux1mE_D1ZZl8JkNjrOcvU6MtsBcsWpnUf2n-wqyO5QKiMMg4pFk3rSHDkY-5rFgDwljw9eeT19qfoTtvS-Y9mMRWYUNyN-OC6MwbR_RfgulUZpBJhT98ZcCxBODQhIyON8XQG8e56F_KxipHC"/>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<h2 class="font-headline-md text-headline-md text-primary mb-4 group-hover:text-surface-tint transition-colors">PCOS / PCOD</h2>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-8 leading-relaxed">
+                        Empathetic, multi-faceted care for polycystic ovarian conditions. Addressing hormonal imbalances, metabolic resistance, and inflammatory markers for holistic symptom relief.
+                    </p>
+<a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors flex items-center mt-auto uppercase tracking-wide" href="book_consultation.html?concern=pcos">
+                        Consult on PCOS/PCOD <span class="material-symbols-outlined ml-2 text-[20px] transition-transform group-hover:translate-x-1" data-icon="arrow_right_alt">arrow_right_alt</span>
+</a>
+</div>
+</article>
+<!-- Card 5 -->
+<article id="fatty-liver" class="bg-surface-container-lowest rounded-2xl overflow-hidden hover:-translate-y-1 transition-all duration-500 custom-shadow flex flex-col h-full group border border-outline-variant/10 scroll-mt-28">
+<div class="h-48 relative overflow-hidden card-img-wrapper bg-surface-container-low">
+<img alt="Organic fluid shapes" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-700 ease-out mix-blend-multiply" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACjU9wFsLl4n5pWBBX8yk1dH4kILyD7ECgyteJ2-SvwivHecIvKeK74mh7XrLtFfpz83313c4f-JYUuUm0GDgueqaEqVWFLD3yM14AOUElaRsoYoHMGUoJVbR-GnmxCqXH-yXgfSRdShf2-QPcH97zoATy3N7_nOSU-W4urnyQmZESiz9R2oKSi7B6wsoU8Hebo4ffQCH5NJ47XeFUhB5-J9Yq1S3cb4WPMYqM6y1ruvl9gVA1BjWh"/>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<h2 class="font-headline-md text-headline-md text-primary mb-4 group-hover:text-surface-tint transition-colors">Fatty Liver</h2>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-8 leading-relaxed">
+                        Hepatic health restoration through targeted lifestyle adjustments and supportive clinical interventions, focusing on reversing fat accumulation and reducing liver stress.
+                    </p>
+<a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors flex items-center mt-auto uppercase tracking-wide" href="book_consultation.html?concern=other">
+                        Consult on Liver Care <span class="material-symbols-outlined ml-2 text-[20px] transition-transform group-hover:translate-x-1" data-icon="arrow_right_alt">arrow_right_alt</span>
+</a>
+</div>
+</article>
+<!-- Card 6 -->
+<article id="lifestyle" class="bg-surface-container-lowest rounded-2xl overflow-hidden hover:-translate-y-1 transition-all duration-500 custom-shadow flex flex-col h-full group border border-outline-variant/10 scroll-mt-28">
+<div class="h-48 relative overflow-hidden card-img-wrapper bg-surface-container-low">
+<img alt="Calm natural landscape" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-700 ease-out mix-blend-multiply" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBM4nLyjOBopJTpljdeXo18Wris9bS8xw6BU2mCd2Ojv1tBngC10IBcTlOeV9eayB5I0blRD8AEffw3j8UTu4dbu-MrnR1EeZihntlluIBR8xotiy03ES-FOqgHaR5f8CMPT00u7VKSHQKy6KlXtVsblmsKiIpOmeFYkHtDWD4j8nAi-ZLX0kM_mO6RtUwuix_5fhW3pWWndU6O2oRr6o8_s9nmrDI8ugQC21fHOYR5e_PDdiP3HaR9"/>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<h2 class="font-headline-md text-headline-md text-primary mb-4 group-hover:text-surface-tint transition-colors">Lifestyle Health</h2>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-8 leading-relaxed">
+                        Preventative care addressing modern stressors, sleep disruption, and chronic fatigue. Cultivating sustainable daily habits that support long-term physiological resilience.
+                    </p>
+<a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors flex items-center mt-auto uppercase tracking-wide" href="book_consultation.html?concern=other">
+                        Consult on Lifestyle Health <span class="material-symbols-outlined ml-2 text-[20px] transition-transform group-hover:translate-x-1" data-icon="arrow_right_alt">arrow_right_alt</span>
+</a>
+</div>
+</article>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="mt-32 px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="bg-surface-container-low rounded-[32px] p-12 md:p-20 text-center relative overflow-hidden">
+<!-- Decorative subtle background elements -->
+<div class="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
+<div class="absolute -top-[20%] -left-[10%] w-[50%] h-[150%] bg-gradient-to-r from-primary/5 to-transparent rotate-12 blur-3xl"></div>
+<div class="absolute -bottom-[20%] -right-[10%] w-[50%] h-[150%] bg-gradient-to-l from-secondary-fixed-dim/10 to-transparent -rotate-12 blur-3xl"></div>
+</div>
+<div class="relative z-10">
+<h2 class="font-display-lg text-[40px] md:text-[48px] leading-tight text-primary mb-6">Ready to Begin Your Care Journey?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-xl mx-auto leading-relaxed">
+                        Schedule a specialized consultation to discuss an individualized treatment plan tailored to your unique metabolic profile.
+                    </p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<a href="book_consultation.html" class="inline-flex items-center justify-center bg-primary text-on-primary font-label-md text-label-md px-10 h-[56px] rounded-lg hover:bg-primary-container hover:text-on-primary-container transition-all duration-300 shadow-md hover:shadow-lg active:scale-95">
+                            Book an Appointment
+</a>
+<a href="book_consultation.html#clinic-info" class="inline-flex items-center justify-center bg-transparent border border-outline text-primary font-label-md text-label-md px-10 h-[56px] rounded-lg hover:bg-surface-container-highest transition-all duration-300 active:scale-95">
+                            Contact Clinic
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant/20 w-full pt-16 md:pt-20 pb-12 mt-12">
+<div class="max-w-container-max mx-auto px-6 md:px-8">
+    <!-- Main Footer Grid (Row & Column format) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 md:gap-12 pb-12 border-b border-outline-variant/15">
+        <!-- Brand & Practice Overview (5 cols on lg) -->
+        <div class="lg:col-span-5 space-y-4">
+            <a class="font-headline-md text-headline-md text-primary font-semibold inline-block hover:opacity-90 transition-opacity" href="home.html">
+                Dr. Abhijeet Gadiwadd
+            </a>
+            <div>
+                <div class="inline-flex items-center gap-2 bg-secondary/10 text-secondary font-label-md text-xs px-3 py-1 rounded-full">
+                    <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+                    BHMS · Metabolic Health Practitioner
+                </div>
+            </div>
+            <p class="font-body-md text-on-surface-variant text-sm leading-relaxed max-w-sm">
+                Integrating evidence-grounded metabolic science with classical clinical homoeopathy to provide personalized, root-cause healing.
+            </p>
+            <div class="pt-2 text-xs font-body-md text-on-surface-variant flex flex-col gap-1.5">
+                <span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-secondary">location_on</span> Clinic in Kolhapur, Maharashtra</span>
+                <span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-secondary">call</span> Direct Line: +91 98765 43210</span>
+            </div>
+        </div>
+
+        <!-- Navigation Columns (7 cols on lg, 2 cols on mobile, 3 cols on sm+) -->
+        <div class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-8">
+            <!-- Col 1: Clinical Focus -->
+            <div class="space-y-4">
+                <p class="font-label-md text-label-md text-primary uppercase tracking-wider text-xs font-semibold">Clinical Focus</p>
+                <ul class="space-y-2.5 text-sm font-body-md">
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="treatments.html#metabolic">Metabolic Health</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="treatments.html#weight">Weight Management</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="treatments.html#pcos">PCOS/PCOD Care</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="treatments.html#diabetes">Diabetes Care</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="treatments.html#fatty-liver">Fatty Liver</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 2: The Practice -->
+            <div class="space-y-4">
+                <p class="font-label-md text-label-md text-primary uppercase tracking-wider text-xs font-semibold">The Practice</p>
+                <ul class="space-y-2.5 text-sm font-body-md">
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="home.html">Home</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="about.html">About Doctor</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="treatments.html">All Treatments</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors block py-0.5" href="book_consultation.html">Book Consultation</a></li>
+                    <li><button type="button" class="text-left text-on-surface-variant hover:text-primary transition-colors block py-0.5" onclick="openInfoModal('portal')">Patient Portal</button></li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Clinic Hours & Booking -->
+            <div class="col-span-2 sm:col-span-1 space-y-4">
+                <p class="font-label-md text-label-md text-primary uppercase tracking-wider text-xs font-semibold">Clinic Hours</p>
+                <ul class="space-y-2 text-xs font-body-md text-on-surface-variant leading-relaxed">
+                    <li class="font-semibold text-primary">Mon - Sat: 10:00 AM - 7:00 PM</li>
+                    <li>Sunday: Prior Appointment</li>
+                    <li class="pt-1 text-secondary font-medium">In-Clinic & Video Consults</li>
+                </ul>
+                <div class="pt-2">
+                    <a href="book_consultation.html" class="inline-flex items-center gap-1.5 font-label-md text-xs text-primary font-semibold hover:text-secondary transition-colors">
+                        <span>Request Slot</span>
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sub-Footer Bottom Row -->
+    <div class="pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-body-md text-on-surface-variant">
+        <div class="space-y-1 text-center md:text-left">
+            <p>
+                &copy; 2024 Dr. Abhijeet Gadiwadd. All rights reserved. Medical Disclaimer: Content is for educational guidance and does not replace in-person consultation.
+            </p>
+            <p class="text-xs text-on-surface-variant/80">
+                All rights of design and development are reserved to <a href="https://kaxon.in" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:text-secondary transition-colors underline decoration-primary/30 underline-offset-2">Kaxon</a>.
+            </p>
+        </div>
+        <div class="flex items-center gap-6 shrink-0">
+            <button type="button" class="text-on-surface-variant hover:text-primary transition-colors" onclick="openInfoModal('privacy')">Privacy Policy</button>
+            <button type="button" class="text-on-surface-variant hover:text-primary transition-colors" onclick="openInfoModal('terms')">Terms of Service</button>
+            <button type="button" class="text-on-surface-variant hover:text-primary transition-colors" onclick="openInfoModal('portal')">Patient Portal</button>
+        </div>
+    </div>
+</div>
+</footer>
+<!-- Mobile Menu Overlay -->
+<div id="mobile-menu" class="fixed inset-0 z-[60] bg-surface-container-lowest translate-x-full transition-transform duration-300 ease-in-out md:hidden flex flex-col">
+    <div class="flex justify-between items-center p-6 border-b border-outline-variant/10">
+        <a class="font-headline-md text-headline-md text-primary font-semibold" href="home.html">
+            Dr. Abhijeet Gadiwadd
+        </a>
+        <button id="close-menu" class="text-primary p-2 rounded-lg hover:bg-surface-container-low transition-colors" aria-label="Close navigation menu">
+            <span class="material-symbols-outlined text-3xl">close</span>
+        </button>
+    </div>
+    <nav class="flex flex-col items-center gap-8 pt-12 flex-grow">
+        <a class="font-label-md text-xl uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="home.html">Home</a>
+        <a class="font-label-md text-xl uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="about.html">About</a>
+        <a class="font-label-md text-xl uppercase tracking-widest text-primary font-semibold border-b-2 border-primary pb-1" href="treatments.html">Treatments</a>
+        <a class="font-label-md text-xl uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="book_consultation.html">Contact</a>
+    </nav>
+    <div class="p-6 border-t border-outline-variant/10">
+        <a href="book_consultation.html" class="w-full bg-primary text-on-primary h-[52px] flex items-center justify-center rounded-lg font-label-md text-label-md hover:bg-primary-container transition-all">
+            Book Consultation
+        </a>
+    </div>
+</div>
+<!-- Info / Legal Modal -->
+<div id="info-modal" class="fixed inset-0 z-[70] bg-black/50 backdrop-blur-sm hidden items-center justify-center p-4">
+    <div class="bg-surface-container-lowest border border-outline-variant/20 rounded-2xl max-w-lg w-full p-8 shadow-2xl relative animate-in fade-in zoom-in-95 duration-200">
+        <button onclick="closeInfoModal()" class="absolute top-6 right-6 text-on-surface-variant hover:text-primary transition-colors p-1 rounded-lg hover:bg-surface-container-low" aria-label="Close modal">
+            <span class="material-symbols-outlined text-2xl">close</span>
+        </button>
+        <div id="modal-content">
+            <!-- Injected via JavaScript -->
+        </div>
+        <div class="mt-8 flex justify-end">
+            <button onclick="closeInfoModal()" class="h-10 px-6 bg-primary text-on-primary rounded-lg font-label-md text-label-md hover:bg-primary-container transition-all">Close</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    const openMenuBtn = document.getElementById('open-menu');
+    const closeMenuBtn = document.getElementById('close-menu');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if(openMenuBtn && closeMenuBtn && mobileMenu) {
+        openMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.remove('translate-x-full');
+        });
+        closeMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.add('translate-x-full');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('translate-x-full');
+            });
+        });
+    }
+
+    const modalData = {
+        portal: {
+            title: "Patient Portal",
+            body: "Welcome to the Dr. Abhijeet Gadiwadd Patient Sanctuary. Current registered patients can securely access diagnostic summaries, metabolic tracking charts, and customized homoeopathic prescription instructions through our encrypted portal service.<br/><br/>To request your direct portal credentials or schedule a follow-up consultation, please contact our clinic concierge or call <strong>+91 98765 43210</strong>."
+        },
+        privacy: {
+            title: "Privacy Policy",
+            body: "Your clinical privacy is our highest priority. All patient consultations, medical histories, pathology reports, and communication records are strictly confidential and stored under medical encryption standards.<br/><br/>We will never share or disclose your personal contact or diagnostic details with third parties without your explicit written consent."
+        },
+        terms: {
+            title: "Terms of Service",
+            body: "The medical and metabolic content provided on this website is for informational and educational purposes. It is designed to complement, not replace, personalized clinical evaluations with Dr. Abhijeet Gadiwadd.<br/><br/>Appointment bookings submitted online are confirmed upon review by our clinical administration team."
+        }
+    };
+
+    function openInfoModal(type) {
+        const modal = document.getElementById('info-modal');
+        const content = document.getElementById('modal-content');
+        if (modal && content && modalData[type]) {
+            content.innerHTML = `
+                <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4 text-primary">
+                    <span class="material-symbols-outlined text-2xl">${type === 'portal' ? 'clinical_notes' : (type === 'privacy' ? 'lock' : 'verified_user')}</span>
+                </div>
+                <h3 class="font-headline-md text-2xl text-primary font-semibold mb-3">${modalData[type].title}</h3>
+                <p class="font-body-md text-on-surface-variant leading-relaxed text-sm md:text-base">${modalData[type].body}</p>
+            `;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+    }
+
+    function closeInfoModal() {
+        const modal = document.getElementById('info-modal');
+        if (modal) {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+    }
+
+    const infoModal = document.getElementById('info-modal');
+    if (infoModal) {
+        infoModal.addEventListener('click', (e) => {
+            if (e.target === infoModal) closeInfoModal();
+        });
+    }
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeInfoModal();
+    });
+
+    // Subtle nav shadow on scroll
+    const navbar = document.getElementById('navbar');
+    if (navbar) {
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 10) {
+                navbar.classList.add('shadow-sm', 'bg-surface/95');
+                navbar.classList.remove('bg-surface/90');
+            } else {
+                navbar.classList.remove('shadow-sm', 'bg-surface/95');
+                navbar.classList.add('bg-surface/90');
+            }
+        });
+    }
+</script>
+</body></html>
